@@ -45,5 +45,3 @@ pipeline {
         }
     }
 }
-#Hello
-<!-- Hello -->
